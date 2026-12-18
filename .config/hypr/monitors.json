@@ -1,0 +1,28 @@
+{
+  "workspaces": [
+    {
+      "name": "Default",
+      "monitors": {
+        "desc:ChangHong Electric Co.,Ltd GDM-245JN": {
+          "resolution": "1920x1080",
+          "refresh_rate": 60.0,
+          "scale": 1.0,
+          "rotation": 0,
+          "position_x": 0,
+          "position_y": 0,
+          "is_primary": false
+        },
+        "eDP-1": {
+          "resolution": "1920x1200",
+          "refresh_rate": 60.003,
+          "scale": 1.0,
+          "rotation": 0,
+          "position_x": 1920,
+          "position_y": 0,
+          "is_primary": true
+        }
+      }
+    }
+  ],
+  "active_workspace": 0
+}
