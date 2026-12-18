@@ -16,6 +16,7 @@ hl.config({
         vrr = 3,
     },
     render = {
+        cm_auto_hdr = 0, -- Keep the desktop color mode when apps enter fullscreen.
         direct_scanout = 2,
         -- Use the option below if you find games constantly black screening for a couple seconds whenever direct scanout enables/disables
         non_shader_cm = 0,
