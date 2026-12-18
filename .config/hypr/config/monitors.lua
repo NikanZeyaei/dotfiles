@@ -15,4 +15,5 @@ hl.monitor({
     position = "0x1080",
     scale    = "1",
     cm       = "srgb",
+    bitdepth = 10,
 })
